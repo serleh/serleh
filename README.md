@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Saleh 👋
 
-<!--
-**serleh/serleh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Full-Stack Developer | Cloud Engineering Enthusiast**
 
-Here are some ideas to get you started:
+I'm a developer passionate about building practical software solutions, learning how systems work under the hood, and exploring cloud infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on strengthening my software engineering skills through hands-on projects, continuous learning, and problem-solving.
+
+### 🚀 What I'm Working On
+
+- Building full-stack applications with modern web technologies.
+- Learning AWS and designing secure, scalable cloud infrastructure.
+- Exploring backend architecture, API development, and database design.
+- Improving my problem-solving skills through Data Structures and Algorithms.
+
+### 🛠️ Technologies & Tools
+
+**Frontend**
+- HTML, CSS, JavaScript, TypeScript
+- React, Next.js, Tailwind CSS
+
+**Backend**
+- Node.js, Express.js
+- PostgreSQL, MongoDB
+- Prisma
+
+**Cloud & DevOps**
+- AWS
+- Docker
+- Linux
+- Git & GitHub
+- Terraform
+
+### 📌 Featured Projects
+
+- **BloodBank** – A blood donor matching platform connecting people who need blood with potential donors.
+- **Penie VTU** – A VTU platform with wallet management, transactions, and airtime/data services.
+- **Hifz Companion** – Exploring technology-assisted Qur'an memorization and recitation feedback.
+- **AWS Cloud Projects** – Hands-on projects exploring cloud networking, security, automation, and infrastructure.
+
+### 📚 Currently Learning
+
+- Advanced backend engineering
+- AWS Cloud Architecture
+- Infrastructure as Code
+- System Design
+- Data Structures & Algorithms
+
+### 🤝 Let's Connect
+
+- GitHub: [@serleh](https://github.com/serleh)
+
+---
+
+*Building, learning, breaking things, and getting better every day.*
